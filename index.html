@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programa Gonzalo</title>
+<meta name="description" content="Un panel de uso privado para un vendedor de Mercado Libre Uruguay: visitas, ventas y conversión de sus propias publicaciones. Solo lee datos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22f%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%233b7bff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231b3b8f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22url%28%23f%29%22/%3E%3Cpath%20d%3D%22M7%2021.5l6-6%204.5%204.5L25%2011.5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%2211.5%22%20r%3D%223%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
+<style>
+:root{color-scheme:light dark;--fondo:light-dark(#fff,#0a101e);--tinta:light-dark(#0f1b33,#e9eefb);--suave:light-dark(#55637d,#9dabc6);--linea:light-dark(#d5ddea,#24314c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:17px/1.6 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+h1,h2{margin:0;font-family:'Source Serif 4',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,52px);max-width:25ch}
+h2{font-size:clamp(28px,3.6vw,38px)}
+h3{margin:0 0 6px;font-size:17px;font-weight:600}
+p{margin:0;max-width:64ch;text-wrap:pretty}
+section,header{padding:clamp(32px,5vw,72px) max(16px,calc((100vw - 1120px)/2))}
+header{padding-bottom:0}
+.marca{display:flex;align-items:center;gap:10px;margin-bottom:clamp(28px,4vw,48px);font:600 20px/1 'Source Serif 4',Georgia,serif}
+.marca svg{width:32px;height:32px}
+.intro{margin-top:18px;font-size:clamp(17px,1.7vw,20px);color:var(--suave)}
+figure{margin:clamp(24px,3.4vw,44px) 0 0}
+img{display:block;width:100%;height:auto;border:1px solid var(--linea);border-radius:12px;box-shadow:0 30px 60px -36px rgb(15 27 51/.5)}
+figcaption{margin-top:14px;font-size:15px;color:var(--suave)}
+h2+p{margin-top:12px;color:var(--suave)}
+.datos{background:linear-gradient(100deg,#0b1b3f,#1d3f94);color:#fff}
+.datos>div{display:grid;gap:28px 40px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(24px,3vw,40px)}
+.datos>div+div{padding-top:28px;margin-top:28px;border-top:1px solid rgb(255 255 255/.22)}
+.datos p{color:#dbe4fb}
+@media(max-width:760px){.datos>div{grid-template-columns:minmax(0,1fr)}picture{display:block;max-width:420px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="marca">
+    <svg aria-hidden="true" viewBox="0 0 32 32"><defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b7bff"/><stop offset="1" stop-color="#1b3b8f"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#f)"/><path d="M7 21.5l6-6 4.5 4.5L25 11.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="11.5" r="3" fill="#fff"/></svg>
+    Programa Gonzalo
+  </div>
+  <h1>Visitas, ventas y conversión de cada publicación</h1>
+  <p class="intro">Un panel de uso privado para un vendedor de Mercado Libre Uruguay. Le muestra cómo rinden sus propias publicaciones, para que encuentre las que venden poco y las mejore.</p>
+  <figure>
+    <picture>
+      <source media="(max-width:760px)" srcset="resumen-celu.png" width="780" height="1640">
+      <img src="resumen.png" width="2400" height="1920" alt="Pantalla de resumen: facturación, ventas, visitas y conversión de los últimos 30 días contra los 30 anteriores, con un gráfico de ventas por día.">
+    </picture>
+    <figcaption>El resumen compara el plazo elegido con el anterior. Los productos y los números de las capturas son inventados.</figcaption>
+  </figure>
+</header>
+
+<section>
+  <h2>Un listado para encontrar qué mejorar</h2>
+  <p>Muestra las publicaciones activas con sus visitas, ventas, conversión y última venta. Se ordena por cualquier columna y se filtra por ventas, conversión, visitas y nombre.</p>
+  <figure>
+    <picture>
+      <source media="(max-width:760px)" srcset="listado-celu.png" width="780" height="1640">
+      <img src="listado.png" width="2400" height="1920" alt="Pantalla de listado: productos con ventas y hasta 3 % de conversión, ordenados de menor a mayor conversión.">
+    </picture>
+    <figcaption>Los productos con ventas que convierten hasta 3 %, de menor a mayor.</figcaption>
+  </figure>
+</section>
+
+<section class="datos">
+  <h2>Qué lee de Mercado Libre</h2>
+  <div>
+    <article><h3>Publicaciones propias</h3><p>Título, foto, estado, precio y stock.</p></article>
+    <article><h3>Visitas</h3><p>Cuántas tuvo cada publicación por día.</p></article>
+    <article><h3>Ventas</h3><p>Publicación, fecha, cantidad e importe. No guarda datos de los compradores.</p></article>
+  </div>
+  <div>
+    <article><h3>Solo lectura</h3><p>No crea ni modifica publicaciones, precios, stock ni ventas.</p></article>
+    <article><h3>Con permiso del titular</h3><p>Cada cuenta la autoriza su titular en la página de Mercado Libre. El programa nunca recibe la contraseña.</p></article>
+    <article><h3>En la computadora del vendedor</h3><p>El programa corre ahí y los datos quedan ahí. No está publicado en internet, y por eso esta página lo muestra con capturas.</p></article>
+  </div>
+</section>
+</body>
+</html>
